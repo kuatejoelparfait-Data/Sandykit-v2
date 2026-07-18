@@ -38,7 +38,7 @@ SANDYKIT est un outil CLI TypeScript avec **deux modes** :
 - npm ≥ 9
 - Git (recommandé)
 - Un agent IA : Claude Code, Cursor, GitHub Copilot, Codex ou Anti Gravity (pour le Mode Commandes)
-- Une clé API : Anthropic, OpenAI, ou Ollama installé localement (pour le Mode Autonome)
+- Une clé API :  OpenAI, ou Ollama installé localement (pour le Mode Autonome)
 
 ### Installer SANDYKIT globalement
 
